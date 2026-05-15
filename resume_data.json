@@ -1,0 +1,104 @@
+{
+    "name": "Santosh Behera",
+    "email": "santoshbehera34514@gmail.com",
+    "phone": "9861224990",
+    "location": "Ganjam,Odisha,761003",
+    "skills": [
+        "C",
+        "Python",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Django",
+        "MySQL",
+        "Git",
+        "GitHub"
+    ],
+    "experience": [
+        {
+            "company": "Web bocket, Bhubaneswar",
+            "role": "Python Django Intern",
+            "duration": "June–Jul, 2025",
+            "description": "Assisted in developing and maintaining web applications using Python (Django framework). Worked on backend APIs, database models, and integration with frontend components. Gained hands-on experience with HTML, CSS, JavaScript, and MySQL/PostgreSQL. Collaborated with the team using Git/GitHub for version control."
+        }
+    ],
+    "projects": [
+        {
+            "project_name": "Smart Home Automation system",
+            "technologies": [
+                "Esp32",
+                "Google voice assistant (Sinric pro)",
+                "C"
+            ],
+            "description": "Developed a Smart Home Automation system using Esp32, Integrated with Google voice assistant via Sinric pro, Programmed in C."
+        },
+        {
+            "project_name": "Tic-Tac-Toe Game",
+            "technologies": [
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "description": "Tic-Tac-Toe Game Using Front Html , CSS and java script"
+        },
+        {
+            "project_name": "An AI-Powered Career Guidance ChatBot",
+            "technologies": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Python"
+            ],
+            "description": "An AI-Powered Career Guidance ChatBot Using HTML, CSS, JS , Python"
+        },
+        {
+            "project_name": "AI-Powered financial insights platform (FinXpert)",
+            "technologies": [
+                "AI-Driven predictions",
+                "Interactive data visualization",
+                "Real-time financial chatbot"
+            ],
+            "description": "An AI-Powered financial insights platform featuring AI-Driven predictions, interactive data visualization, and a real-time financial chatbot."
+        }
+    ],
+    "education": [
+        {
+            "degree": "MCA",
+            "institution": "GIFT Autonomous , Bhubaneswar",
+            "year": "Pursuing",
+            "marks": "8.6 CGPA"
+        },
+        {
+            "degree": "BSc",
+            "institution": "Kshetramohan Science College , Naredrapur",
+            "year": "2024",
+            "marks": "65%"
+        },
+        {
+            "degree": "12th",
+            "institution": "Kshetramohan Science College , Narendrapur",
+            "year": "2020",
+            "marks": "58%"
+        },
+        {
+            "degree": "10th",
+            "institution": "Raghuntha Bidyapitha , Bellagam , Ganjam",
+            "year": "2018",
+            "marks": "70%"
+        }
+    ],
+    "highest_education": "MCA",
+    "marks_cgpa": [
+        "8.6 CGPA",
+        "65%",
+        "58%",
+        "70%"
+    ],
+    "achievements": [
+        "Participated in CodeNexus Hackathon, Festronix, conducted by GIFT Autonomous College, and developed FinXpert An AI-Powered financial insights platform featuring AI-Driven predictions, interactive data visualization, and a real-time financial chatbot."
+    ],
+    "certifications": [],
+    "linkedin": "Santosh-behera-152133338",
+    "github": "Santosh190512",
+    "summary": "To leverage my strong academic background in computer application and my passion for problem solving to contribute to the success of programing organization"
+}
